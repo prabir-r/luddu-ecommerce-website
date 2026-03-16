@@ -1,4 +1,4 @@
-# Luddu Sweets Ecommerce Website
+![Website Preview](luddu-homepage-design.jpg.jpg)
 
 Modern sweets ecommerce website UI design.
 
